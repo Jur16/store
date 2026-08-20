@@ -62,7 +62,7 @@ public class Main {
             System.out.println("You have " + money * usd + "USD!");
             text.setText("You have " + money * usd + "USD!");
         } else {
-            System.out.println("Sorry, we don´t have this currency in our System!");
+            System.out.println("Currency Error!");
             text.setText("Sorry we don´t have this currency in our System!");
         }
     }
