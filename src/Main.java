@@ -44,6 +44,12 @@ public class Main {
             }
         });
 
+        button2.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+            }
+        });
+
         frame.add(text);
         frame.add(textField);
         frame.add(currencyField);
