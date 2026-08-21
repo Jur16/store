@@ -47,6 +47,8 @@ public class Main {
         button2.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
+                String textFromCurrencyfield = currencyField.getText();
+
             }
         });
 
@@ -71,5 +73,8 @@ public class Main {
             System.out.println("Currency Error!");
             text.setText("Sorry we don´t have this currency in our System!");
         }
+    }
+
+    public static void currency(String textFromCurrencyfield) {
     }
 }
